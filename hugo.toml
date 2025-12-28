@@ -25,7 +25,7 @@ enableRobotsTXT = true
   #   LanguageCode = "pl-PL"
   #   contentDir = "content.pl"
     [languages.en.params]
-      madeWith = "Made with [Bear Cub](https://github.com/clente/hugo-bearcub)"
+      madeWith = "Made with [Bear Cub](https://github.com/clente/hugo-bearcub) | Powered by [ebil.club](https://ebil.club) >:3"
 
 [params]
   description = "My website"
